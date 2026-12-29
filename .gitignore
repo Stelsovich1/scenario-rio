@@ -1,0 +1,15 @@
+node_modules/
+dist/
+ScenarioMusicTags.zip
+Scenario-rio-*.zip
+.cache/
+.vite/
+test-results/
+playwright-report/
+coverage/
+*.tsbuildinfo
+.idea/
+*.local
+*.bundle
+# Local mockup embeds a private script and a PDF page.
+/prototype/
